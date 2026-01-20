@@ -1,0 +1,178 @@
+/* body{
+    line-height: 1.7;
+} */
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: 600;
+    color: #2973B2;
+}
+
+.menu-item a{
+    color: #222;
+    text-decoration: none;
+    transition: all 0.4s;
+    font-weight: 600;
+    font-weight: bold;
+}
+
+.menu-item a:hover
+{
+    color:#2973B2 ;
+}
+
+.menu-item p
+{
+    font-weight: 500;
+}
+
+.menu-item img
+{
+    width: 100%;
+    height: 225px;
+}
+
+
+
+section
+{
+    padding: 10px;
+    padding-bottom: 70px;
+}
+
+.shadow-on-hover
+{
+    transition: all 0.3s;
+}
+
+.shadow-on-hover:hover
+{
+    box-shadow: 0 10px 40px #48A6A7;
+}
+
+.btn-brand{
+    border-radius: 0;
+    padding: 14px 38px;
+    border-color: #2A8387;
+    background-color: #2A8387;
+    font-weight: 500;
+    color: #fff;
+}
+
+.btn-brand:hover
+{
+    border-color:#2A8387;
+    background-color:#2A8387 ;
+    color: black;
+}
+
+.btn-send
+{
+    border-radius: 0;
+    padding: 14px 38px;
+    border-color: #2A8387;
+    background-color: #2A8387;
+    font-weight: 500;
+    color: #fff;
+}
+
+.btn-send:hover
+{
+    border-color: #2A8387;
+    background-color:#2A8387;
+    color: black;
+}
+
+.bg-cover
+{
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+#heroSlider h6::after,
+#heroSlider h6::before
+{
+    content: " ";
+    width: 20px;
+    height: 4px;
+    background-color: #ffffff;
+    display: inline-block;
+    margin: 10px;
+    vertical-align: middle;
+}
+
+.slide-1
+{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(../Images/Cover-1.jpg);
+}
+
+.slide-2
+{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(../Images/Food_Banner.jpg);
+}
+
+.intro-text
+{
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.intro-text p{
+    max-width: 500px;
+    margin:auto;
+}
+
+.intro-text h1{
+    font-size: 50px;
+}
+
+/* Menu */
+#menu .nav-pills .nav-link
+{
+    background-color:#fff;
+    margin-left: 8px;
+    margin-right: 8px;
+    color: #222;
+    border-radius: 100px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+#menu .nav-pills .nav-link.active
+{
+    background-color: #36A9AE;
+    color: #ffffff;
+}
+
+.menu-item .stars
+{
+    color:#F58d17 ;
+}
+
+/* Team */
+.team-member img{
+    border-radius: 500px;
+    max-width: 240px;
+    box-shadow: -10px -10px 0 #36A9AE;
+    height: 225px;
+}
+
+/* reservation */
+
+#reservation .form-control
+{
+    border-radius: 0;
+}
+
+#reservation .form-control:focus
+{
+    box-shadow: none;
+    border-color: #36A9AE;
+}
+
+#reservation input.form-control
+{
+    height: 47px;
+}
+
+
+

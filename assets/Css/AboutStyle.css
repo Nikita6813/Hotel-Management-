@@ -1,0 +1,273 @@
+
+h1{
+  color: #2973B2;
+  text-align: center;
+  
+  
+}
+.card-txt
+{
+   /* padding: 20px; */
+  color:#2973B2;
+  font-weight: bold;
+  font-size: 25px;
+}
+.card-history
+{
+  font-size: 17px;
+  color:black;
+  text-align: justify;
+  font-family: "Poppins", serif;
+}
+  
+
+/* .vsm
+{
+   font-size: 25px;  
+  animation-duration: 3s;
+  animation-name: slide-in;
+  -moz-animation-iteration-count: infinite;
+}
+@keyframes slide-in
+{
+  from{
+    translate: 150vw 0;
+    scale: 200% 1;
+  }
+  to{
+    translate: 0 0;
+    scale: 100% 1s;
+  }
+} */
+
+/* / */
+.span
+{
+  padding: 20px;
+  font-size: 20px;
+  display: flex;
+  color: #48A6A7;
+  text-align: center;
+  justify-content: center;
+  
+}
+.timeless
+{
+  font-size: 50px;
+  text-align: center;
+}
+
+.MuiBox-root
+{
+  height: 40%;
+  width: 100%;
+  
+}
+
+/*.container8{
+  width: 1115px;
+  /* padding: 20px; */
+  /* margin: 20px ; */
+
+  /*background: #ddd;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.box{
+  width: 300px;
+  height: 350px;
+  background: orange;
+  margin: 0px 10px;
+  /* transition: 1s; */
+
+/*}
+.box:hover{
+  transform: scale(1.1);
+  background: #ff800a;
+  z-index: 2;
+  box-shadow: 2px 2px 2px #000;
+  
+}*/
+@media screen and (max-width: 726px) {
+  .bottom-div {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+  }
+}  
+  
+@media screen and (max-width: 1100px) {
+  .top-div {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+  }
+}  
+
+
+.row h1
+{
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 50px;
+}
+
+.promo_title
+{
+  color: #2973B2;
+  font-family: "Poppins", serif;
+  
+}
+
+i{
+  color: #9ACBD0;
+}
+/*about us section start here*/
+
+.col-container {
+  font-family: "Heebo", sans-serif;
+ width: 100vw;
+ margin-top: 4%;
+ display: flex;
+}
+
+.about-txt
+{
+  color: #216198;
+  font-size: 50px;
+}
+
+.about-test
+{
+  font-size: 27px;
+  color:#48A6A7 ;
+  
+}
+.history
+{
+  color: #0a0a0a;
+  text-align: justify;
+
+}
+.card-text1
+{
+  color: #9ACBD0;
+  text-align: center;
+  
+}
+/* #Vission
+{
+  justify-content: center;
+  margin: 20px;
+  padding: 20px;
+} */
+
+
+/* vission and mission css*/
+
+
+
+/* Style the counter cards */
+.card-vm {
+  box-shadow: 0 4px 8px 0 rgba(238, 236, 236, 0.897); /* this adds the "card" effect */
+  padding: 20px;
+  text-align: center;
+  background-color: #f1f1f1;
+  margin: 20px;
+  border-radius: 4rem 0;
+  background: linear-gradient(to left, rgb(238, 240, 240) 50%, #dde1e7 50%);
+  box-shadow: 5px 5px 10px #e1e1e1;
+  height: 100%;
+  
+  
+}
+.card-vm h3
+{
+  color:#2973B2 ;
+}
+.card-vm p
+{
+  color: black ;
+  
+}
+
+.card-vm:hover
+{
+     bottom: 0; 
+    height: 250px; 
+    width: 100%;
+     /* position: absolute;  */
+    /* z-index: -1; */
+    background:white;
+    animation: popBackground 0.3s ease-in;  
+    background-position: right;  
+
+}
+
+/* .historyimg
+{
+  width: 120%;
+  height: 120%;
+} */
+
+/* @media screen and(max-width:px)
+{
+  .aboutcontent{
+
+
+
+  }
+
+
+} */
+
+
+/* Responsive columns - one column layout (vertical) on small screens */
+@media screen and (max-width: 1262px) {
+  .column {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+  }
+}  
+@media screen  and(max-width:981) {
+  .Management{
+    /* width: 100%; */
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+  
+  }
+  
+}
+@media screen and (max-width:430){
+  .history{
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+  
+  }
+  
+} 
+
+@media screen and (min-width: 430px) {
+  .navfluid {
+display: block; 
+  
+
+ }
+} 
+
+/* @media (max-width: 1100px) {
+  .historyimg {
+  min-width: 50%;
+  
+
+ }
+}  */
+

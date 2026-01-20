@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOTEL MANAGEMENT</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css"
+      integrity="sha512-UTNP5BXLIptsaj5WdKFrkFov94lDx+eBvbKyoe1YAfjeRPC+gT5kyZ10kOHCfNZqEui1sxmqvodNUx3KbuYI/A==" crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <!-- <link rel="stylesheet" href="../Css/service.css"> -->
+  <link rel="stylesheet" href="../Css/style.css">
+  <link rel="shortcut icon" href="../Images/favicon-32x32.png" type="image/x-icon">
+
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/navbar-fixed/">
+
+
+  <!-- Icon Link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <!-- jQuery Cdn -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <style>
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", serif;
+    }
+
+    .nav-link {
+
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    .nav-link:hover {
+      font-size: 150%;
+      color: #216198;
+    }
+
+    .activePage{
+
+color: #216198 !important;
+}
+  </style>
+
+</head>
+
+<body>
+  <div class="container-fluid">
+
+    <!-- navbar & banner -->
+    <div class="row">
+      <div class="col">
+        <div class="hero ">
+          <div class="container-fluid">
+            <img class="back-video" src="../Images/swimming-pool-2128578_1920.jpg">
+
+
+            <nav class="navbar fixed-top navbar-expand-lg px-2 ">
+
+              <a class="navbar-brand" href="#">
+                <img src="../Images/logo.png" alt="" class="logo navbar-brand" alt="logo">
+              </a>
+
+
+              <button class="navbar-toggler text-white fs-5 fw-bolder" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation" style="background: #fff;">
+                <span class="navbar-toggler-icon" style="color: #fff;"></span>
+              </button>
+
+              <div class="collapse navbar-collapse" id="navbarSupportedContent" style="padding: 20px;">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item"><a class="nav-link text-white px-3" href="/index.html">HOME</a></li>
+                  <li class="nav-item"><a class="nav-link text-white px-3" href="./About_Us.html">ABOUT</a></li>
+                  <li class="nav-item"><a class="nav-link text-white px-3 activePage" href="./Rooms.html">SERVICES</a></li>
+                  <li class="nav-item"><a class="nav-link text-white px-3" href="./Restaurant.html">RESTURANT</a></li>
+                  <li class="nav-item"><a class="nav-link text-white px-3" href="./Contact.html">CONTACT</a></li>
+
+                </ul>
+                <form class="d-flex">
+
+                  <a class="btn booking-btn text-white btn-outline-dark" type="submit" href="/index.html"
+                    style="font-weight: bolder; font-size: 1rem;">Connect Us</a>
+
+                </form>
+              </div>
+            </nav>
+
+            <div class="content text-center">
+              <h1>IMPERIAL</h1>
+              <a href="./Restaurant.html" class="Expo">Explore</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Start -->
+  <div class="row" style="margin:auto 120px;">
+    <div class="col-md-12 room_head">
+      <h1 class="p-4">OUR SERVICES</h1>
+      <div class="container" style="background-color: tan;">
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="card h-100 crd-content">
+              <img src="../Images/Acpremiumroom.jfif" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room ">AC PREMIUM ROOM</h5>
+                <p class="card-text crdtxt ">This is a wider card with supporting text below as a natural lead-in to
+                  additional content.</p>
+                <p class="text-center crdtxt ">$1999.00<span>$1599.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-3"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Ac Premium Room</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="card h-100 crd-content">
+              <img src="../Images/ExecutiveRoom.jfif" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room ">EXECUTIVE ROOM</h5>
+                <p class="card-text crdtxt ">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt ">$2199.00<span>$1999.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5" data-bs-target="booknow"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <!-- <p class="text-center">$1999.00<span>$1599.00</span></p> -->
+                <h3 class="service-head">Executive Room</h3>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content">
+              <img src="../Images/Banquethall.jfif" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room">BANQUET HALL</h5>
+                <p class="card-text crdtxt text-white" style="font-size: 20px;">This card has supporting text below as a
+                  natural lead-in to additional content.
+                </p>
+                <p class="text-center crdtxt text-white" style="font-size: 20px;">$5000.00<span>$3500.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Banquet Hall</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content">
+              <img src="../Images/DeluxeRoom1.jfif" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room">DELUXE ROOM</h5>
+                <p class="card-text crdtxt">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt ">$1800.00<span>$1500.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Deluxe Room</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content">
+              <img src="../Images/Weddinghall.jfif" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room">WEDDING HALL</h5>
+                <p class="card-text  crdtxt">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt ">$8000.00<span>$6500.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Wedding Hall</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content">
+              <img src="../Images/NonAcroom.jpg" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room">NON AC ROOM</h5>
+                <p class="card-text crdtxt ">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt ">$1600.00<span>$1499.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Non Ac Room</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- <div class="col">
+             
+              <div class="card h-100" id="crd">
+                <img src="./Sparoom.jpg" class="card-img-top" alt="..." style="height:300px;">
+                <div class="card-body">
+                  <h5 class="card-title_room ">SPA ROOM</h5>
+                  <p class="card-text text-white"style="font-size: 20px;">This is a wider card with supporting text below as a natural lead-in to
+                    additional content.</p>
+                    <p class="text-center text-white"style="font-size: 20px;">$1999.00<span>$1599.00</span></p>
+                    <div class="rate flex">
+                      <i class="fa fa-star" style="color: yellow;"></i>
+                      <i class="fa fa-star" style="color: yellow;"></i>
+                      <i class="fa fa-star" style="color: yellow;"></i>
+                      <i class="fa fa-star" style="color: yellow;"></i>
+                      <i class="fa fa-star" style="color: yellow;"></i>                  
+                    </div>
+                  <a href="#" class="btn mt-5"> BOOK NOW </a>
+                </div>
+                <div class="card-footer">
+                  <h3 class="service-head"> Spa Room</h3>
+                </div>
+              </div>
+            </div>
+          </div> 
+        -->
+          <!-- <div id="morecard" class="row row-cols-1 row-cols-md-3 g-4"> -->
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content">
+              <img src="../Images/lawnhall.jfif" class="card-img-top" alt="..." style="height:300px; ">
+              <div class="crdbdy">
+                <h5 class="card-title_room  p-2">LAWN HALL</h5>
+                <p class="card-text crdtxt ">This is a wider card with supporting text below as a natural  content.</p>
+                <p class="text-center crdtxt ">$4000.00<span>$3500.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Lawn Hall</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content" id="crd">
+              <img src="../Images/Conferencehall.jpg" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room ">CONFERENCE HALL</h5>
+                <p class="card-text crdtxt ">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt ">$3300.00<span>$2700.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Conference Hall</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content" id="crd">
+              <img src="../Images/relaxy room.jpg " class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room">RELUXY ROOM</h5>
+                <p class="card-text crdtxt ">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt ">$2100.00<span>$1800.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head"> Relaxy Room</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content" id="crd">
+              <img src="../Images/Luxuryroom.jfif" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room">LUXURY ROOM</h5>
+                <p class="card-text crdtxt ">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt ">$1700.00<span>$1499.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Luxury Room</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+
+            <div class="card h-100 crd-content" id="crd">
+              <img src="../Images/AcRoom.jpg" class="card-img-top" alt="..." style="height:300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room">AC ROOM</h5>
+                <p class="card-text crdtxt ">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt">$2499.00<span>$2000.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-5"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head"> Ac Room</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="card h-100 crd-content" id="crd">
+              <img src="../Images/birthday hall.jpg" class="card-img-top" alt="..." style="height: 300px;">
+              <div class="crdbdy">
+                <h5 class="card-title_room">BIRTHDAY HALL</h5>
+                <p class="card-text crdtxt ">This card has supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <p class="text-center crdtxt">$7000.00<span>$5500.00</span></p>
+                <div class="rate flex">
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow;"></i>
+                  <i class="fa fa-star" style="color: yellow; "></i>
+                </div>
+                <a href="#bookingForm" class="btn_book mt-4"> BOOK NOW </a>
+              </div>
+              <div class="card-footer">
+                <h3 class="service-head">Birthday Hall</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- <div class="col" >
+           
+              <div class="card h-100" id="crd">
+                <img src="./premierroom.jfif" class="card-img-top" alt="..." style="height: 300px;">
+                <div class="card-body">
+                  <h5 class="card-title_room"> PERMIER ROOM</h5>
+                  <p class="card-text text-white"style="font-size: 20px;">This is a wider card with supporting text below as a natural lead-in to
+                    additional content.</p>
+                    <p class="text-center"style="font-size: 20px;">$1999.00<span>$1599.00</span></p>
+                    <div class="rate flex">
+                      <i class="fa fa-star" style="color: yellow;"></i>
+                      <i class="fa fa-star" style="color: yellow;"></i>
+                      <i class="fa fa-star" style="color: yellow;"></i>
+                      <i class="fa fa-star" style="color: yellow;"></i>
+                      <i class="fa fa-star" style="color: yellow;"></i>                  
+                    </div>
+                  <a href="#" class="btn mt-5"> BOOK NOW </a>
+                </div>
+                <div class="card-footer">
+                  <h3 class="service-head">Premier Room</h3>
+                </div>
+              </div>
+            </div> -->
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+  <div class btn-container>
+    <!-- <a href="#" class="seebt">See More</a> -->
+    <!-- <button class="seebt" id="toglecard">See More</button> -->
+    <!-- <div id="text"> -->
+    <!-- <span class="more-content">Here is the additional content that will be shown when you click 'See More'.</span> -->
+
+
+    <!-- </div> -->
+    <!-- <button id="toggle-btn">See More</button> -->
+  </div>
+  </div>
+  </div>
+
+  <!-- Gallary  -->
+
+  <div class="container room_head">
+    <h1 class="p-4">OUR GALLARY </h1>
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+          aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+          aria-label="Slide 5"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"
+          aria-label="Slide 6"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6"
+          aria-label="Slide 7"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="7"
+          aria-label="Slide 8"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../Images/window-3178666_1920.jpg" class="d-block w-100" alt="..." style="height: 550px;">
+        </div>
+        <div class="carousel-item">
+          <img src="../Images/swimming.jpg" class="d-block w-100" alt="..." style="height: 550px;">
+        </div>
+        <div class="carousel-item">
+          <img src="../Images/breakfast.jpg" class="d-block w-100" alt="..." style="height: 550px;">
+        </div>
+        <div class="carousel-item ">
+          <img src="../Images/Galleryimg.jpg" class="d-block w-100" alt="..." style="height: 550px;">
+        </div>
+        <div class="carousel-item">
+          <img src="../Images/hotel  gall.jpg" class="d-block w-100" alt="..." style="height: 550px;">
+        </div>
+        <div class="carousel-item">
+          <img src="../Images/receptionistsgall.jpg" class="d-block w-100" alt="..." style="height: 550px;">
+        </div>
+        <div class="carousel-item">
+          <img src="../Images/hotel-dining.jpg" class="d-block w-100" alt="..." style="height: 550px;">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- logo section -->
+
+  <div class="container px-4 py-5 room_head" style="background-color: bisque; margin-top: 20px;">
+    <h1 class="pb-2 border-bottom" style="padding: 20px;">Hotel Services</h1>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-5">
+      <div class="col d-flex align-items-start">
+
+        <i class="fas fa-wifi p-4  icon"></i>
+
+        <!-- <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em"><use xlink:href="#bootstrap"/></svg> -->
+        <div>
+          <h3 class="fw-bold mb-0 fs-4 text-body-emphasis"> Free Wi-Fi</h3>
+          <p>Paragraph of text beneath the heading to explain the heading.</p>
+        </div>
+      </div>
+      <div class="col d-flex align-items-start">
+        <i class="fas fa-spa p-4 icon"></i>
+        <!-- <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em"><use xlink:href="#cpu-fill"/></svg> -->
+        <div>
+          <h3 class="fw-bold mb-0 fs-4  text-body-emphasis">Spa and Wellness</h3>
+          <p>Paragraph of text beneath the heading to explain the heading.</p>
+        </div>
+      </div>
+      <div class="col d-flex align-items-start">
+        <i class="fas fa-concierge-bell p-4 icon"></i>
+        <!-- <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em"><use xlink:href="#calendar3"/></svg> -->
+        <div>
+          <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">24/7 Room Service</h3>
+          <p>Paragraph of text beneath the heading to explain the heading.</p>
+        </div>
+      </div>
+      <div class="col d-flex align-items-start">
+        <i class="fas fa-utensils p-4 icon"></i>
+        <!-- <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em"><use xlink:href="#home"/></svg> -->
+        <div>
+          <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Restaurant and Bar</h3>
+          <p>Paragraph of text beneath the heading to explain the heading.</p>
+        </div>
+      </div>
+      <div class="col d-flex align-items-start">
+        <i class="fas fa-dumbbell p-4 id icon"></i>
+        <!-- <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em"><use xlink:href="#speedometer2"/></svg> -->
+        <div>
+          <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Fitness Center</h3>
+          <p>Paragraph of text beneath the heading to explain the heading.</p>
+        </div>
+      </div>
+      <div class="col d-flex align-items-start">
+        <i class="fa-sharp-duotone fa-solid fa-person-swimming p-4 icon"></i>
+        <!-- <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em"><use xlink:href="#toggles2"/></svg> -->
+        <div>
+          <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Swimming Pool</h3>
+          <p>Paragraph of text beneath the heading to explain the heading.</p>
+        </div>
+      </div>
+      <div class="col d-flex align-items-start">
+        <i class="fa-duotone fa-regular fa-bluetooth p-4 icon"></i>
+        <!-- <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em"><use xlink:href="#geo-fill"/></svg> -->
+        <div>
+          <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Blutooth</h3>
+          <p>Paragraph of text beneath the heading to explain the heading.</p>
+        </div>
+      </div>
+      <div class="col d-flex align-items-start">
+        <i class="fa-duotone fa-solid fa-suitcase-rolling p-4 icon"></i>
+        <!-- <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em"><use xlink:href="#tools"/></svg> -->
+        <div>
+          <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Luggege</h3>
+          <p>Paragraph of text beneath the heading to explain the heading.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- Form-Section -->
+
+  <div class="container-fluid"
+    style="background-image: url('https://static.vecteezy.com/system/resources/previews/007/724/623/non_2x/bright-interior-with-leaf-shadow-3d-illustration-with-shadow-overlay-effect-vector.jpg'); background-repeat: no-repeat; background-size:cover; height: auto; margin-bottom: 0; padding: 20px;">
+
+    <div class="form-container room_head">
+      <h1 class="p-4"> Room Booking Form</h1>
+      <form id="bookingForm" onsubmit="return validateForm(event)" class="frm-ctrl">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <label for="name">Full Name:</label>
+            <input type="text" class="form-control" id="name" name="name" placeholder="Enter your full name">
+            <span id="name-error" class="error-message"></span>
+          </div>
+
+          <div class="col-md-6">
+            <label for="email">Email:</label>
+            <input type="email" id="email" class="form-control" name="email" placeholder="Enter your email">
+            <span id="email-error" class="error-message"></span>
+          </div>
+
+          <div class="col-md-6">
+            <label for="checkin">Check-In Date:</label>
+            <input type="date" class="form-control"  id="checkin" name="checkin">
+            <span id="checkin-error" class="error-message"></span>
+          </div>
+
+          <div class="col-md-6">
+            <label for="checkout">Check-Out Date:</label>
+            <input type="date" class="form-control" id="checkout" name="checkout">
+            <span id="checkout-error" class="error-message"></span>
+          </div>
+
+          <div class="col-md-6">
+            <label for="room">Room Type:</label>
+            <select id="room" name="room" class="form-select">
+              <option value="single">Single Room</option>
+              <option value="double">Double Room</option>
+              <option value="suite">Suite</option>
+            </select>
+          </div>
+
+          <div class="col-md-6">
+            <label for="guests">Number of Guests:</label>
+            <input type="number" class="form-control" id="guests" name="guests" min="1">
+            <span id="guests-error" class="error-message"></span>
+          </div>
+
+
+          <button class="fw-bold btn-primary btn-custom " type="submit">Book Now</button>
+      </form>
+      <div id="successMessage" class="success-message">Form submitted successfully!</div>
+
+    </div>
+  </div>
+  </div>
+
+
+
+  <!-- Footer Start -->
+
+  <div class="container-fluid">
+    <!-- footer  start-->
+
+    <div class="row">
+        <div class="col p-0">
+
+            <footer class="py-2  navbar-dark bg-dark bg-gradient ">
+
+                <div class="container footer-container">
+                    <div class="row align-items-center">
+                        <!-- col-sm-6 -->
+                        <div class=" col-md-4 footer-div">
+
+                            <p class="text-secondary mt-5">FOR BOOKINGS CONTACT</p>
+                            <p class="text-light">1-800-111-825</p>
+                            <p class="text-secondary ">CUSTOMER SUPPORT</p>
+                            <p class="text-light">contactat@imperial.com</p>
+                            <p class="text-light"text-center>reservations@imperial.com</p>
+                        </div>
+                        <div class="col-md-4 footer-div">
+                            <p class="text-secondary mt-5 ">QUICK LINKS</p>
+                            <p><a class="text-light text-decoration-none" href="./About_Us.html">ABOUT</a></p>
+                            <p><a class="text-light text-decoration-none" href="./Rooms.html">SERVICESS</a></p>
+                            <p><a class="text-light text-decoration-none" href="./Restaurant.html">RESTURANT</a></p>
+                            <p><a class="text-light text-decoration-none" href="./Contact.html">CONTACT</a></p>
+                        </div>
+                        <div class="col-md-4 footer-div">
+                            <div class="col-md-4  ">
+                            <p class="text-secondary">CONNECT US</p>
+
+                            <ul class="nav justify-content-start mt-0 pt-0 pb-3 mb-3 ">
+
+                                <li class="nav-item"><a href="https://www.facebook.com/marinainn/" target="_blank"
+                                        class="nav-link px-2 "><i class="bi bi-facebook"></i></a></li>
+                                <li class="nav-item"><a href="https://www.instagram.com/marinainnatgrandedunes"
+                                        target="_blank" class="nav-link px-2"><i class="bi bi-instagram"></i></a>
+                                </li>
+                                <li class="nav-item"><a href="https://x.com/marinainn" target="_blank"
+                                        class="nav-link px-2 "><i class="bi bi-twitter"></i></a></li>
+                            </ul>
+
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col border-top">
+                            <p class="text-center text-secondary  mt-3">Copywrite &copy; 2019 Hotel IMPERIAL - All
+                                Rights Reserved </p>
+                        </div>
+                    </div>
+            </footer>
+
+        </div>
+    </div>
+</div>
+
+
+  <script>
+    function validateForm(event) {
+      event.preventDefault(); // Prevent form submission
+
+      // Reset error messages
+      document.querySelectorAll('.error-message').forEach(msg => msg.style.display = 'none');
+
+      let isValid = true;
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const checkin = document.getElementById("checkin").value;
+      const checkout = document.getElementById("checkout").value;
+      const guests = document.getElementById("guests").value;
+
+      // Validate Full Name
+      if (name === "") {
+        document.getElementById("name-error").textContent = "Please enter your full name.";
+        document.getElementById("name-error").style.display = "block";
+        isValid = false;
+      }
+
+      // Validate Email
+      if (email === "") {
+        document.getElementById("email-error").textContent = "Please enter a valid email.";
+        document.getElementById("email-error").style.display = "block";
+        isValid = false;
+      }
+
+      // Validate Check-in Date
+      if (checkin === "") {
+        document.getElementById("checkin-error").textContent = "Please select a check-in date.";
+        document.getElementById("checkin-error").style.display = "block";
+        isValid = false;
+      }
+
+      // Validate Check-out Date
+      if (checkout === "") {
+        document.getElementById("checkout-error").textContent = "Please select a check-out date.";
+        document.getElementById("checkout-error").style.display = "block";
+        isValid = false;
+      } else if (new Date(checkout) <= new Date(checkin)) {
+        document.getElementById("checkout-error").textContent = "Check-out date must be after check-in date.";
+        document.getElementById("checkout-error").style.display = "block";
+        isValid = false;
+      }
+
+      // Validate Number of Guests
+      if (guests <= 0 || guests === "") {
+        document.getElementById("guests-error").textContent = "Number of guests must be at least 1.";
+        document.getElementById("guests-error").style.display = "block";
+        isValid = false;
+      }
+
+      if (isValid) {
+        alert("Booking successful! We have received your details.");
+        return true;
+      }
+      return false;
+    }
+  </script>
+
+
+
+
+  <script src="../JS/script.js"></script>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+    integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>
